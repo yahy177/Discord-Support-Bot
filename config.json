@@ -1,9 +1,10 @@
 {
-    "channelID": "voice_channel_id",
-    "token": "bot_token",
-    "mp3File": "support.mp3",
-    "timeout": 1.5,
-    "textChannelID": "channel_id_for_send_alert",
-    "supportRoleID": "support_role_id",
-    "categoryID": "category_id_of_support"
+    "channelID": "1441163335960629379"
+    "token": " MTQzNzg0MDM3NTY1Mjk0NjA3Mw.GEw_hH.2mB_Md7dfd2ixde2o5T1FaTQH25yqTsP0jrwdQ "
+    "mp3File": "support.mp3"
+    "timeout": 1.5
+    "textChannelID": "1374765271444619325"
+    "supportRoleID": "1374765044633440350"
+    "categoryID": "1440820155033845861"
+
 }
